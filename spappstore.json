@@ -6,13 +6,13 @@
     {
       "id": "0x0000005B",
       "name": "Bilibili",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "versionCode": 100,
-      "summary": "Bilibili music player for Volvo Sensus with IVIExtension handshake, QR login & synced lyrics",
+      "summary": "Bilibili music player for Volvo Sensus with physical media keys, QR login & lyrics",
       "author": "chunhuan-liu",
-      "url": "packages/0x0000005B-1.0.1.zip",
-      "size": 45882,
-      "sha256": "8c18a604f341907503f9bdaa98083df43ab39448b093472981a9e3fdb0a51a58",
+      "url": "packages/0x0000005B-1.0.2.zip",
+      "size": 46246,
+      "sha256": "31eed1cc1b03101e05c1e64df1b78aa4500b5219d34fa2cad4a2f2b2e2f7cddd",
       "ihu": [
         "3.0",
         "3.1",
