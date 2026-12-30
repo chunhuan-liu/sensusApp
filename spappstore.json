@@ -6,19 +6,31 @@
     {
       "id": "0x0000005B",
       "name": "Bilibili",
-      "version": "1.0.7",
-      "versionCode": 107,
+      "version": "1.0.8",
+      "versionCode": 108,
       "summary": "Bilibili music player (fid=4877008049) with synced lyrics",
       "author": "chunhuan-liu",
-      "url": "packages/0x0000005B-1.0.7.zip",
-      "size": 46224,
-      "sha256": "35870384f697739618493c256b344aad65f31df821fd695bd0dace30d0c68696",
+      "url": "packages/0x0000005B-1.0.8.zip",
+      "size": 46248,
+      "sha256": "cf58f9fa8acd3e21da40759221b4f62f1f7bb3fda812f162e44e50821d0aec06",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "1.0.7",
+          "versionCode": 107,
+          "url": "packages/0x0000005B-1.0.7.zip",
+          "size": 46224,
+          "sha256": "35870384f697739618493c256b344aad65f31df821fd695bd0dace30d0c68696",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "1.0.6",
           "versionCode": 106,
