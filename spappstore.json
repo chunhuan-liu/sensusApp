@@ -5,14 +5,14 @@
   "apps": [
     {
       "id": "0x0000005B",
-      "name": "Bilibili",
+      "name": "BMusic",
       "version": "1.1.0",
-      "versionCode": 109,
+      "versionCode": 110,
       "summary": "BMusic - Bilibili music player for Volvo Sensus with synced lyrics",
       "author": "chunhuan-liu",
       "url": "packages/0x0000005B-1.1.0.zip",
-      "size": 59652,
-      "sha256": "78e5c4802eea026da72201241131da37e0816b4adca8bcf0e1f0fc55ffac2b41",
+      "size": 59656,
+      "sha256": "e1b82353d2bc1af63ba1126245db6b533ca653c85fcc6cd7c0aa6eb74c7fbb6e",
       "ihu": [
         "3.0",
         "3.1",
