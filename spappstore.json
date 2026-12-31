@@ -4,142 +4,15 @@
   "discoverable": true,
   "apps": [
     {
-      "id": "0x0000005B",
+      "id": "0x000000D5",
       "name": "BMusic",
       "version": "1.2.0",
       "versionCode": 120,
-      "summary": "BMusic - Bilibili music player for Volvo Sensus with synced lyrics",
-      "author": "chunhuan-liu",
-      "url": "packages/0x0000005B-1.2.0.zip",
-      "size": 80474,
-      "sha256": "5e334273878b45b3312a5bf81db9f13d37d89e96ad143f6a897089180dce9e09",
-      "ihu": [
-        "3.0",
-        "3.1",
-        "3.2"
-      ],
-      "versions": [
-        {
-          "version": "1.1.2",
-          "versionCode": 112,
-          "url": "packages/0x0000005B-1.1.2.zip",
-          "size": 62485,
-          "sha256": "2b5d399dcb7ca56ae3fb4b47a005dd3550119e54597d2e58fafe34998c10ad3f",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.1.1",
-          "versionCode": 111,
-          "url": "packages/0x0000005B-1.1.1.zip",
-          "size": 59692,
-          "sha256": "7a87143d0210a55303b08a319a4276925cddc4fe5ed676a4fba5d5e4787b2ee1",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.1.0",
-          "versionCode": 110,
-          "url": "packages/0x0000005B-1.1.0.zip",
-          "size": 59656,
-          "sha256": "e1b82353d2bc1af63ba1126245db6b533ca653c85fcc6cd7c0aa6eb74c7fbb6e",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.8",
-          "versionCode": 108,
-          "url": "packages/0x0000005B-1.0.8.zip",
-          "size": 46248,
-          "sha256": "cf58f9fa8acd3e21da40759221b4f62f1f7bb3fda812f162e44e50821d0aec06",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.7",
-          "versionCode": 107,
-          "url": "packages/0x0000005B-1.0.7.zip",
-          "size": 46224,
-          "sha256": "35870384f697739618493c256b344aad65f31df821fd695bd0dace30d0c68696",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.6",
-          "versionCode": 106,
-          "url": "packages/0x0000005B-1.0.6.zip",
-          "size": 46108,
-          "sha256": "ad96118597a0b752c60ba3b60c192a3b15a87797a794c512cd8d881af450eb0a",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.5",
-          "versionCode": 105,
-          "url": "packages/0x0000005B-1.0.5.zip",
-          "size": 46113,
-          "sha256": "a4f3e0f37a35b308afbc2985688439a0fbd319f214ba161a02a4ad003fce05e7",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.4",
-          "versionCode": 104,
-          "url": "packages/0x0000005B-1.0.4.zip",
-          "size": 46265,
-          "sha256": "68e2c96723fea45ae46d5c3ea4c0d5ea333035b5a89529883f02577c3228a673",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.3",
-          "versionCode": 103,
-          "url": "packages/0x0000005B-1.0.3.zip",
-          "size": 46261,
-          "sha256": "d9dc2219be46bd82338ef01a539a553e2c8c6d5f774d0e76eb0cf14874280673",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.2",
-          "versionCode": 100,
-          "url": "packages/0x0000005B-1.0.2.zip",
-          "size": 46246,
-          "sha256": "31eed1cc1b03101e05c1e64df1b78aa4500b5219d34fa2cad4a2f2b2e2f7cddd",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        }
-      ]
+      "summary": "",
+      "author": "",
+      "url": "packages/0x000000D5-1.2.0.zip",
+      "size": 80475,
+      "sha256": "4ea33907a269fe7a6151882010ff9bbf9a282e1f51d68d05ea4fa473c20e5172"
     }
   ]
 }
