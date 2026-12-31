@@ -6,14 +6,21 @@
     {
       "id": "0x000000D5",
       "name": "BMusic",
-      "version": "1.2.6",
-      "versionCode": 126,
+      "version": "1.2.7",
+      "versionCode": 127,
       "summary": "",
       "author": "",
-      "url": "packages/0x000000D5-1.2.6.zip",
-      "size": 83378,
-      "sha256": "10e3ad5afff10470f4cd3c1307d6e90e582459c7fd1ba586cd4c0808c24e9e99",
+      "url": "packages/0x000000D5-1.2.7.zip",
+      "size": 84614,
+      "sha256": "03148725dfc103f035689e12e3abb2b8328d1311ca4d76ed5b9bbc61ac6281ea",
       "versions": [
+        {
+          "version": "1.2.6",
+          "versionCode": 126,
+          "url": "packages/0x000000D5-1.2.6.zip",
+          "size": 83378,
+          "sha256": "10e3ad5afff10470f4cd3c1307d6e90e582459c7fd1ba586cd4c0808c24e9e99"
+        },
         {
           "version": "1.2.5",
           "versionCode": 125,
