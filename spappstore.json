@@ -71,6 +71,18 @@
           "sha256": "4ea33907a269fe7a6151882010ff9bbf9a282e1f51d68d05ea4fa473c20e5172"
         }
       ]
+    },
+    {
+      "id": "0x000000D6",
+      "name": "WMusic",
+      "version": "1.0.0",
+      "versionCode": 100,
+      "summary": "Local WebDAV audio player (FLAC/MP3/WAV/AAC)",
+      "author": "",
+      "url": "packages/0x000000D6-1.0.0.zip",
+      "size": 175981,
+      "sha256": "997d32f4ce1954b46f522715c906f75bdb6ddb07a7556ddc9ef362bbc3d8ec4f",
+      "versions": []
     }
   ]
 }
